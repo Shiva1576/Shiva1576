@@ -21,7 +21,11 @@ I'm a Computer Science student passionate about backend development, applied AI,
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Shiva1576&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ### 📈 Contribution Graph
+
 <p align="center">
- <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=Shiva1576&bg_color=00000000&color=1f9c8f&line=1f9c8f&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://workers.dev" alt="activity graph" />
 </p>
-<p align="center"><i>⭐️ From <a href="https://github.com/Shiva1576">Shiva kumar</a></i></p>
+
+<p align="center">
+  <i>⭐️ From <a href="https://github.com">Shiva kumar</a></i>
+</p>
