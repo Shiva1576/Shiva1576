@@ -20,12 +20,4 @@ I'm a Computer Science student passionate about backend development, applied AI,
 ![](https://streak-stats.demolab.com/?user=Shiva1576&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Shiva1576&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://workers.dev" alt="activity graph" />
-</p>
-
-<p align="center">
-  <i>⭐️ From <a href="https://github.com">Shiva kumar</a></i>
-</p>
+<p align="center"><i>⭐️ From <a href="https://github.com/shiva1576">Shiva Vardha</a></i></p>
